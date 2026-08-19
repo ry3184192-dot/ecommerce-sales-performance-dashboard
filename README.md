@@ -83,4 +83,33 @@ Analyzed sales performance across East, North, South, and West regions. **East**
 ## 📊 Dashboard Preview
 
 ![E-Commerce Sales Dashboard](dashboard-preview.png)
+## 🛠️ Tools & Skills
 
+- Microsoft Excel
+- Data Cleaning
+- Data Analysis
+- PivotTables
+- PivotCharts
+- KPI Dashboard Development
+- Business Intelligence
+- Sales & Profit Analysis
+- Data Visualization
+
+## 📊 Key Findings
+
+- 💰 Total Sales: ₹14.47M
+- 📈 Total Profit: ₹3.78M
+- 🎯 Overall Profit Margin: 26.13%
+- 🏆 Top Product by Sales: Laptop — ₹6.72M
+- 📅 Highest Sales Month: May — ₹1.91M
+- 🥇 Highest Profit Category: Electronics — ₹2.90M
+- 🌍 Highest Sales Region: East — ₹4.30M
+- 📦 Total Quantity Sold: 1,502 units
+
+## 💡 Business Recommendations
+
+- Focus on high-performing products such as Laptops and Electronics.
+- Investigate low-performing categories and products for improvement.
+- Analyze monthly fluctuations to improve sales planning.
+- Strengthen sales strategies in high-performing regions.
+- Monitor profit margins while increasing sales volume.
