@@ -80,3 +80,7 @@ Analyzed sales performance across East, North, South, and West regions. **East**
 
 ### Project Type
 **Data Analytics / Business Intelligence — Microsoft Excel**
+## 📊 Dashboard Preview
+
+![E-Commerce Sales Dashboard](dashboard-preview.png)
+
